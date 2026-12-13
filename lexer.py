@@ -6,12 +6,14 @@ tokens = [
     'PLUS',
     'NUMBER',
     'SPACE',
-    'NEWLINE'
+    'NEWLINE',
+    'COMMENT'
 ]
 
 # Simple tokens
 t_PLUS = r'\+'
 t_SPACE = r'\ '
+t_ignore_COMMENT = r'\#.*'
 
 # Complex tokens
 def t_NUMBER(t):
